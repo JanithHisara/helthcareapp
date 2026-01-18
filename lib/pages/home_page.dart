@@ -16,7 +16,7 @@ class HomePage extends StatelessWidget {
         child: Column(
           children: [
             homeTile(context, 'Book Appointment', Icons.calendar_month, '/appointment'),
-            homeTile(context, 'My Appointments', Icons.list, '/myAppointments'),
+            homeTile(context, 'My Appointments', Icons.list_alt, '/myAppointments'),
             homeTile(context, 'Profile', Icons.person, '/profile'),
           ],
         ),
@@ -26,11 +26,13 @@ class HomePage extends StatelessWidget {
 
   Widget homeTile(BuildContext context, String text, IconData icon, String route) {
     return Card(
+      elevation: 4,
       margin: const EdgeInsets.symmetric(vertical: 10),
+      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
       child: ListTile(
         leading: Icon(icon, color: Colors.red),
-        title: Text(text),
-        trailing: const Icon(Icons.arrow_forward_ios),
+        title: Text(text, style: const TextStyle(fontWeight: FontWeight.w600)),
+        trailing: const Icon(Icons.arrow_forward_ios, size: 18),
         onTap: () => Navigator.pushNamed(context, route),
       ),
     );

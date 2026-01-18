@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1006632873027",
+    "project_id": "healthcareapp-2fb9a",
+    "storage_bucket": "healthcareapp-2fb9a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1006632873027:android:2cae4f1862bdf4d27338f6",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDwORp1TYwW19wOHsArkKnpZkSE1_Q3gvs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

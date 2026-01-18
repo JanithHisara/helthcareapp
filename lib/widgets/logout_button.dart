@@ -6,6 +6,7 @@ class LogoutButton extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return IconButton(
+      tooltip: 'Logout',
       icon: const Icon(Icons.logout),
       onPressed: () {
         Navigator.pushNamedAndRemoveUntil(
